@@ -1,0 +1,40 @@
+<!--Untuk membuat teks-->
+<resources>
+    <string name="app_name">my_Android_App</string>
+    <string name="title">Tams App</string>
+    <string name="body">Praktikum android pada mata kuliah pemrograman perangkat bergerak (mobile)</string>
+    <string name="btn_submit">Submit</string>
+    <string name="version">Versi 1.0</string>
+    <string name="copyright">Copyright 2025 Tama.Inc</string>
+
+    <string name="dash_title">DASHBOARD</string>
+    <string name="dash_btn_profile">PROFILE</string>
+    <string name="dash_btn_gadget">PILIHAN GADGET</string>
+    <string name="dash_btn_agama">PILIHAN AGAMA</string>
+    <string name="dash_btn_calc">KALKULATOR SEDERHANA</string>
+    <string name="dash_btn_logout">LOGOUT</string>
+
+    <!--    Konten Untuk Profil-->
+    <string name="profile_title">About Application</string>
+    <string name="profile_isi">Aplikasi ini adalah sebuah produk dari mata kuliah pemrograman perangkat bergerak</string>
+
+    <!--    Konten Untuk Gadget-->
+    <string name="gadget_title">About Gadget</string>
+    <string name="gadget_isi">Ini adalah halaman gadget</string>
+
+    <!--    Konten Untuk Agama-->
+    <string name="agama_title">About Agama</string>
+    <string name="agama_isi">Ini adalah halaman yang menampilkan agama yang ada di indonesia, diantaranya Islam, Kristen Protestan, Katolik, Hindu, Buddha dan Konghucu</string>
+
+    <!--    Konten Untuk Kalkulator-->
+    <!--    Konten Untuk Gadget-->
+    <string name="calculator_title">About Calculator</string>
+    <string name="calculator_isi">Ini adalah halaman untuk menampilkan kalkulator</string>
+
+<!--    Konten Form Login-->
+    <string name='lg_title'>LOGIN</string>
+    <string name="lg_intro">Silahkan masukkan akun anda disini</string>
+    <string name="lg_text_username">Username</string>
+    <string name="lg_text_password">Password</string>
+    <string name="lg_btn_login">SUBMIT</string>
+</resources>

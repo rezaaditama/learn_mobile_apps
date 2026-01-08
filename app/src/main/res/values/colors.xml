@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--Definisi Warna-->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ungu">#68A81EFF</color>
+    <color name="red">#68E21028</color>
+    <color name="pink">#68D014AA</color>
+    <color name="blue">#3F51B5</color>
+</resources>
